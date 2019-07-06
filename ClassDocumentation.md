@@ -56,7 +56,7 @@ It's recommended to generate documentation from preprocessed source. Use preproc
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:---------------:|
 |destDir ‡     |Directory where to put XML files|No default value  |
-|encoding      |Use specified encoding when reading source files. Not yet implemented|No default value  |
+|encoding      |Use specified encoding when reading source files|No default value  |
 
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
